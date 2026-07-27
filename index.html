@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resistor Color Code Calculator</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎨 Resistor Color Code Calculator</h1>
+
+<p class="subtitle">
+Calculate the value of a 4-Band resistor.
+</p>
+
+<div class="calculator">
+
+<label>Band 1</label>
+
+<select id="band1" onchange="updateBands()">
+<option value="0" data-color="black">Black</option>
+<option value="1" data-color="brown">Brown</option>
+<option value="2" data-color="red">Red</option>
+<option value="3" data-color="orange">Orange</option>
+<option value="4" data-color="yellow">Yellow</option>
+<option value="5" data-color="green">Green</option>
+<option value="6" data-color="blue">Blue</option>
+<option value="7" data-color="violet">Violet</option>
+<option value="8" data-color="gray">Grey</option>
+<option value="9" data-color="white">White</option>
+</select>
+
+<label>Band 2</label>
+
+<select id="band2" onchange="updateBands()">
+<option value="0" data-color="black">Black</option>
+<option value="1" data-color="brown">Brown</option>
+<option value="2" data-color="red">Red</option>
+<option value="3" data-color="orange">Orange</option>
+<option value="4" data-color="yellow">Yellow</option>
+<option value="5" data-color="green">Green</option>
+<option value="6" data-color="blue">Blue</option>
+<option value="7" data-color="violet">Violet</option>
+<option value="8" data-color="gray">Grey</option>
+<option value="9" data-color="white">White</option>
+</select>
+
+<label>Multiplier</label>
+
+<select id="multiplier" onchange="updateBands()">
+<option value="1" data-color="black">Black ×1</option>
+<option value="10" data-color="brown">Brown ×10</option>
+<option value="100" data-color="red">Red ×100</option>
+<option value="1000" data-color="orange">Orange ×1K</option>
+<option value="10000" data-color="yellow">Yellow ×10K</option>
+<option value="100000" data-color="green">Green ×100K</option>
+<option value="1000000" data-color="blue">Blue ×1M</option>
+</select>
+
+<label>Tolerance</label>
+
+<select id="tolerance">
+<option data-color="gold">±5%</option>
+<option data-color="silver">±10%</option>
+</select>
+
+<button onclick="calculateOutput()">
+Calculate Resistance
+</button>
+
+<button onclick="resetCalculator()">Reset
+</button>
+
+</div>
+
+<div class="resistor">
+
+<div class="wire"></div>
+
+<div class="body">
+
+<div id="c1" class="band"></div>
+
+<div id="c2" class="band"></div>
+
+<div id="c3" class="band"></div>
+
+<div id="c4" class="band gold"></div>
+
+</div>
+
+<div class="wire"></div>
+
+</div>
+<div class="resistor">
+
+    <div class="wire"></div>
+
+    <div class="resistor-body">
+        <div class="band" id="bandColor1"></div>
+        <div class="band" id="bandColor2"></div>
+        <div class="band" id="bandColor3"></div>
+        <div class="band" id="bandColor4"></div>
+    </div>
+
+    <div class="wire"></div>
+
+</div>
+
+<h2 id="result">
+Resistance =
+</h2>
+
+<footer>
+
+Made with ❤️ by Swathi
+
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
